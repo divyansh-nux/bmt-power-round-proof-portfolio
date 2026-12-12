@@ -29,9 +29,6 @@ The document includes work related to:
 - Collaborative Writing
 - Mathematical Communication
 
-## Repository Contents
-
-- `BMT_2026_Power_Round.pdf`
 
 ## My Contribution
 
